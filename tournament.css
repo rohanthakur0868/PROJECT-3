@@ -517,7 +517,7 @@ ease;
 
   .tournament-controls input,
   .filter-btn {
-    width: 100%;
+    width: 51%;
   }
 
   .tournament-grid,
@@ -531,28 +531,25 @@ ease;
     height: auto;
 }
 
-  .card-info h4,
-  .card2-info h4 {
+  .card-info h4 {
     font-size: 16px;
     margin-left: 0;
   }
-.card2-info .date span {
-  
-    font-size: 17px;
-    font-weight: 700;
-  
-}
-.card-info .date span {
-     font-size: 19px;
-   
-}
+
+      .card-info .date {
+        font-size: 9px;
+    }
+
+  .card-info .date span {
+    font-size: 11px;    
+  }
     .card-info .venue {
-        font-size: 11px;
-        display: none;
+        font-size: 9px;
+    
     }
 
 .card-info .time {
-    font-size: 11px;
+    font-size: 9px;
 }
 
 
@@ -604,6 +601,19 @@ ease;
     font-size: 34px;          
     line-height: 1.3;
   }
+      .tournament-controls input {
+        width: 60%;
+    }
+.card2-info h4 {
+    margin: 0;
+    font-size: 15px;
+    color: #242565;
+    line-height: 22px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 15px;
+   margin-left: 0px;
+}
 
   
 .logo img {
@@ -646,11 +656,12 @@ ease;
         height: 88px;
     }
 
-  .card-info h4,
-  .card2-info h4 {
-    font-size: 17px;
-    margin-left: 0;
-  }
+     .card-info h4 {
+        font-size: 12px;
+        margin-left: 0;
+        line-height: normal;
+    }
+
   
 
   .button-tickets {
@@ -749,19 +760,47 @@ ease;
     margin-right: 0;
   }
 
-  .tournament-grid,
-  .match-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+ 
 
-  .card,
-  .card2 {
-    max-width: 100%;
-  }
-    .card-info h4, .card2-info h4 {
-        font-size: 9px;
-        display: none;
+.card2-info h4 {
+    margin: 0;
+     font-size: 17px; 
+   
+     line-height: 22px; 
+    font-weight: 700;
+   
+    margin-bottom: 15px;
+     margin-left: 0px; 
+}
+    .button-tickets {
+        font-size: 7px;
+        /* padding: 0px 147px 0px 45px; */
     }
+
+
+.button-tickets {
+    background: #F5167E;
+    border: none;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    width: 114px; 
+     height: 30px;
+}
+.card2-info .date span {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #F5167E;
+}
+  
+  .card2 {
+    width: 100%;
+  }
+    
 
 .button-tickets {
         
@@ -802,7 +841,46 @@ ease;
     gap: 20px;
   }
 
-  
+  .card2-info h4 {
+    margin: 0;
+     font-size: 17px; 
+   
+     line-height: 22px; 
+    font-weight: 700;
+   
+    margin-bottom: 15px;
+     margin-left: 0px; 
+}
+    .button-tickets {
+        font-size: 7px;
+        /* padding: 0px 147px 0px 45px; */
+    }
+
+
+.button-tickets {
+    background: #F5167E;
+    border: none;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    width: 114px; 
+     height: 30px;
+}
+.card2-info .date span {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #F5167E;
+}
+
+.button-tickets {
+        
+        font-size: 7px;
+        padding: 0px 12px 0px 12px;
+    }
 
   .footer-container {
     flex-direction: column;
@@ -841,7 +919,7 @@ ease;
 @media (max-width: 1200px) {
 
   .container {
-    padding: 20px 40px;
+    padding: 20px 7px;
   }
 
   .hero-container {
@@ -868,7 +946,7 @@ ease;
  
 
   .match-grid {
-    grid-template-columns: repeat(2, 1fr);
+    
     gap: 20px;
   }
 

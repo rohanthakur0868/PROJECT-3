@@ -580,7 +580,10 @@ nav ul {
     padding: 10px;
     gap: 10px;
   }
-
+ .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
   .learn-more-btn {
    
     width: 122px;
@@ -685,6 +688,10 @@ nav ul {
     width: 100%;
     margin-top: 20px;
   }
+  .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
     .card-info .venue {
         font-size: 7px;
         color: #666;
@@ -717,10 +724,10 @@ nav ul {
     padding: 6px 12px;
   }
 
-
-  .card {
-    max-width: 95%;
-  }
+.card {
+        width: 100%;
+        height: auto;
+    }
   
   
   
@@ -802,6 +809,7 @@ nav ul {
 
   nav ul li {
     text-align: center;
+    padding: 6px;
   }
 
   nav ul li a {
@@ -940,7 +948,7 @@ nav ul {
 
 
   .container {
-    padding: 20px 40px;
+    padding: 20px 7px;
   }
     .hero-container {
         flex-direction: column;
